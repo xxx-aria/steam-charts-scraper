@@ -1,0 +1,7 @@
+# службові файли Python і macOS
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+venv/
+.ipynb_checkpoints/
