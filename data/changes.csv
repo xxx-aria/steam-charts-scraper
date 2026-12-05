@@ -439,3 +439,379 @@ timestamp,app_id,game,change,field,old,new
 2026-12-05 17:10:16,2139460,Once Human,changed,peak_today,20148,20197
 2026-12-05 17:10:16,526870,Satisfactory,new,,,
 2026-12-05 17:10:16,1325860,VTube Studio,gone,,,
+2026-12-05 17:40:16,730,Counter-Strike 2,changed,players,1270141,1237560
+2026-12-05 17:40:16,570,Dota 2,changed,players,1092626,1096613
+2026-12-05 17:40:16,570,Dota 2,changed,peak_today,1092626,1097674
+2026-12-05 17:40:16,578080,PUBG: BATTLEGROUNDS,changed,players,776929,687455
+2026-12-05 17:40:16,4262460,ROB RUN,changed,players,351680,361926
+2026-12-05 17:40:16,3419430,Bongo Cat,changed,rank,6,5
+2026-12-05 17:40:16,3419430,Bongo Cat,changed,players,206695,202192
+2026-12-05 17:40:16,1172470,Apex Legends™,changed,rank,5,6
+2026-12-05 17:40:16,1172470,Apex Legends™,changed,players,218613,194279
+2026-12-05 17:40:16,1422450,Deadlock,changed,players,152732,156676
+2026-12-05 17:40:16,252490,Rust,changed,players,133186,134822
+2026-12-05 17:40:16,2868840,Slay the Spire 2,changed,players,128599,122523
+2026-12-05 17:40:16,3240220,Grand Theft Auto V Enhanced,changed,players,120839,115056
+2026-12-05 17:40:16,431960,Wallpaper Engine,changed,players,118087,113346
+2026-12-05 17:40:16,440,Team Fortress 2,changed,players,111550,110967
+2026-12-05 17:40:16,3393110,AION 2,changed,players,106196,104450
+2026-12-05 17:40:16,1938090,Call of Duty®,changed,players,105333,103196
+2026-12-05 17:40:16,1174180,Red Dead Redemption 2,changed,players,97431,95550
+2026-12-05 17:40:16,1091500,Cyberpunk 2077,changed,players,95080,94613
+2026-12-05 17:40:16,271590,Grand Theft Auto V Legacy,changed,rank,18,17
+2026-12-05 17:40:16,271590,Grand Theft Auto V Legacy,changed,players,93226,91620
+2026-12-05 17:40:16,236390,War Thunder,changed,rank,19,18
+2026-12-05 17:40:16,236390,War Thunder,changed,players,91718,87552
+2026-12-05 17:40:16,4115450,Phantom Blade Zero,changed,rank,17,19
+2026-12-05 17:40:16,4115450,Phantom Blade Zero,changed,players,94746,86327
+2026-12-05 17:40:16,2507950,Delta Force,changed,players,91350,82232
+2026-12-05 17:40:16,413150,Stardew Valley,changed,players,76731,71381
+2026-12-05 17:40:16,359550,Tom Clancy's Rainbow Six Siege,changed,rank,23,22
+2026-12-05 17:40:16,359550,Tom Clancy's Rainbow Six Siege,changed,players,65960,66455
+2026-12-05 17:40:16,230410,Warframe,changed,rank,22,23
+2026-12-05 17:40:16,230410,Warframe,changed,players,66406,65042
+2026-12-05 17:40:16,438100,VRChat,changed,players,65298,64814
+2026-12-05 17:40:16,2272360,"Warhammer 40,000: Dawn of War IV",changed,players,63415,64468
+2026-12-05 17:40:16,4080220,EA SPORTS FC™ 27,changed,rank,27,26
+2026-12-05 17:40:16,4080220,EA SPORTS FC™ 27,changed,players,61986,62701
+2026-12-05 17:40:16,3678970,TBH: Task Bar Hero,changed,rank,26,27
+2026-12-05 17:40:16,3678970,TBH: Task Bar Hero,changed,players,62302,61073
+2026-12-05 17:40:16,381210,Dead by Daylight,changed,players,61882,60838
+2026-12-05 17:40:16,4530370,Football Manager 27,changed,players,59903,60164
+2026-12-05 17:40:16,4530370,Football Manager 27,changed,peak_today,59903,60276
+2026-12-05 17:40:16,2357570,Overwatch®,changed,players,58908,58617
+2026-12-05 17:40:16,322170,Geometry Dash,changed,rank,35,31
+2026-12-05 17:40:16,322170,Geometry Dash,changed,players,54329,55891
+2026-12-05 17:40:16,322170,Geometry Dash,changed,peak_today,55062,55891
+2026-12-05 17:40:16,5052450,Desktop Wallet Heroes,changed,players,56294,53969
+2026-12-05 17:40:16,5052450,Desktop Wallet Heroes,changed,peak_today,68092,65962
+2026-12-05 17:40:16,1973530,Limbus Company,changed,rank,31,33
+2026-12-05 17:40:16,1973530,Limbus Company,changed,players,57150,53003
+2026-12-05 17:40:16,1973530,Limbus Company,changed,peak_today,62159,60301
+2026-12-05 17:40:16,394360,Hearts of Iron IV,changed,rank,37,34
+2026-12-05 17:40:16,394360,Hearts of Iron IV,changed,players,52334,50705
+2026-12-05 17:40:16,4348910,Probably Stolen - Cyberpunk Shopkeeper Sim,changed,rank,36,35
+2026-12-05 17:40:16,4348910,Probably Stolen - Cyberpunk Shopkeeper Sim,changed,players,52635,50348
+2026-12-05 17:40:16,227300,Euro Truck Simulator 2,changed,rank,39,36
+2026-12-05 17:40:16,227300,Euro Truck Simulator 2,changed,players,49572,49622
+2026-12-05 17:40:16,227300,Euro Truck Simulator 2,changed,peak_today,49572,49622
+2026-12-05 17:40:16,322330,Don't Starve Together,changed,rank,34,37
+2026-12-05 17:40:16,322330,Don't Starve Together,changed,players,54871,49003
+2026-12-05 17:40:16,1203220,NARAKA: BLADEPOINT,changed,rank,33,38
+2026-12-05 17:40:16,1203220,NARAKA: BLADEPOINT,changed,players,56035,47461
+2026-12-05 17:40:16,1086940,Baldur's Gate 3,changed,rank,40,39
+2026-12-05 17:40:16,1086940,Baldur's Gate 3,changed,players,46670,46938
+2026-12-05 17:40:16,1086940,Baldur's Gate 3,changed,peak_today,46670,46938
+2026-12-05 17:40:16,1366800,Crosshair X,changed,rank,42,40
+2026-12-05 17:40:16,1366800,Crosshair X,changed,players,44257,46879
+2026-12-05 17:40:16,1366800,Crosshair X,changed,peak_today,44257,46879
+2026-12-05 17:40:16,1867240,WARDOGS,changed,players,45069,46075
+2026-12-05 17:40:16,2767030,Marvel Rivals,changed,rank,43,42
+2026-12-05 17:40:16,2767030,Marvel Rivals,changed,players,43397,44869
+2026-12-05 17:40:16,221100,DayZ,changed,rank,48,43
+2026-12-05 17:40:16,221100,DayZ,changed,players,40986,43184
+2026-12-05 17:40:16,221100,DayZ,changed,peak_today,42052,43184
+2026-12-05 17:40:16,108600,Project Zomboid,changed,rank,46,44
+2026-12-05 17:40:16,108600,Project Zomboid,changed,players,41958,42417
+2026-12-05 17:40:16,108600,Project Zomboid,changed,peak_today,41958,42417
+2026-12-05 17:40:16,1426210,It Takes Two,changed,rank,38,45
+2026-12-05 17:40:16,1426210,It Takes Two,changed,players,52086,42280
+2026-12-05 17:40:16,250900,The Binding of Isaac: Rebirth,changed,rank,44,46
+2026-12-05 17:40:16,250900,The Binding of Isaac: Rebirth,changed,players,42856,42066
+2026-12-05 17:40:16,289070,Sid Meier’s Civilization® VI,changed,rank,45,47
+2026-12-05 17:40:16,289070,Sid Meier’s Civilization® VI,changed,players,42239,41141
+2026-12-05 17:40:16,1623730,Palworld,changed,rank,47,48
+2026-12-05 17:40:16,1623730,Palworld,changed,players,41542,39814
+2026-12-05 17:40:16,105600,Terraria,changed,players,40972,38931
+2026-12-05 17:40:16,892970,Valheim,changed,rank,53,50
+2026-12-05 17:40:16,892970,Valheim,changed,players,36135,37401
+2026-12-05 17:40:16,1808500,ARC Raiders,changed,rank,55,51
+2026-12-05 17:40:16,1808500,ARC Raiders,changed,players,36020,37350
+2026-12-05 17:40:16,294100,RimWorld,changed,rank,50,52
+2026-12-05 17:40:16,294100,RimWorld,changed,players,37338,36988
+2026-12-05 17:40:16,1905180,OBS Studio,changed,rank,54,53
+2026-12-05 17:40:16,1905180,OBS Studio,changed,players,36081,35826
+2026-12-05 17:40:16,3241660,R.E.P.O.,changed,rank,51,54
+2026-12-05 17:40:16,3241660,R.E.P.O.,changed,players,36408,35304
+2026-12-05 17:40:16,2807960,Battlefield™ 6,changed,rank,52,55
+2026-12-05 17:40:16,2807960,Battlefield™ 6,changed,players,36298,35074
+2026-12-05 17:40:16,2300320,Farming Simulator 25,changed,rank,59,56
+2026-12-05 17:40:16,2300320,Farming Simulator 25,changed,players,32593,33405
+2026-12-05 17:40:16,4000,Garry's Mod,changed,rank,60,57
+2026-12-05 17:40:16,4000,Garry's Mod,changed,players,32292,32827
+2026-12-05 17:40:16,4000,Garry's Mod,changed,peak_today,32292,32827
+2026-12-05 17:40:16,550,Left 4 Dead 2,changed,rank,56,58
+2026-12-05 17:40:16,550,Left 4 Dead 2,changed,players,34546,32608
+2026-12-05 17:40:16,1142710,Total War: WARHAMMER III,changed,rank,61,59
+2026-12-05 17:40:16,1142710,Total War: WARHAMMER III,changed,players,31912,32054
+2026-12-05 17:40:16,1142710,Total War: WARHAMMER III,changed,peak_today,31912,32135
+2026-12-05 17:40:16,3932890,Escape from Tarkov,changed,rank,57,60
+2026-12-05 17:40:16,3932890,Escape from Tarkov,changed,players,33852,31931
+2026-12-05 17:40:16,1245620,ELDEN RING,changed,rank,58,61
+2026-12-05 17:40:16,1245620,ELDEN RING,changed,players,32778,31742
+2026-12-05 17:40:16,292030,The Witcher 3: Wild Hunt — Remastered,changed,rank,63,62
+2026-12-05 17:40:16,292030,The Witcher 3: Wild Hunt — Remastered,changed,players,31614,31533
+2026-12-05 17:40:16,292030,The Witcher 3: Wild Hunt — Remastered,changed,peak_today,31614,31630
+2026-12-05 17:40:16,489830,The Elder Scrolls V: Skyrim Special Edition,changed,rank,66,63
+2026-12-05 17:40:16,489830,The Elder Scrolls V: Skyrim Special Edition,changed,players,30210,30972
+2026-12-05 17:40:16,489830,The Elder Scrolls V: Skyrim Special Edition,changed,peak_today,30472,30972
+2026-12-05 17:40:16,1203620,Enshrouded,changed,rank,69,64
+2026-12-05 17:40:16,1203620,Enshrouded,changed,players,29976,30955
+2026-12-05 17:40:16,1203620,Enshrouded,changed,peak_today,30374,30955
+2026-12-05 17:40:16,238960,Path of Exile,changed,rank,68,65
+2026-12-05 17:40:16,238960,Path of Exile,changed,players,30053,30817
+2026-12-05 17:40:16,261550,Mount & Blade II: Bannerlord,changed,rank,62,66
+2026-12-05 17:40:16,261550,Mount & Blade II: Bannerlord,changed,players,31767,30767
+2026-12-05 17:40:16,1222670,The Sims™ 4,changed,rank,70,67
+2026-12-05 17:40:16,1222670,The Sims™ 4,changed,players,29839,30558
+2026-12-05 17:40:16,1222670,The Sims™ 4,changed,peak_today,29839,30558
+2026-12-05 17:40:16,1281930,tModLoader,changed,rank,64,68
+2026-12-05 17:40:16,1281930,tModLoader,changed,players,31172,29083
+2026-12-05 17:40:16,2344520,Diablo® IV,changed,rank,72,69
+2026-12-05 17:40:16,2344520,Diablo® IV,changed,players,29357,29031
+2026-12-05 17:40:16,3681610,DRAGON QUEST MONSTERS: The Withered World,changed,rank,65,70
+2026-12-05 17:40:16,3681610,DRAGON QUEST MONSTERS: The Withered World,changed,players,30517,28877
+2026-12-05 17:40:16,553850,HELLDIVERS™ 2,changed,players,29631,28300
+2026-12-05 17:40:16,2246340,Monster Hunter Wilds,changed,rank,67,72
+2026-12-05 17:40:16,2246340,Monster Hunter Wilds,changed,players,30083,28208
+2026-12-05 17:40:16,251570,7 Days to Die,changed,players,29022,28175
+2026-12-05 17:40:16,284160,BeamNG.drive,changed,rank,78,74
+2026-12-05 17:40:16,284160,BeamNG.drive,changed,players,26108,26509
+2026-12-05 17:40:16,284160,BeamNG.drive,changed,peak_today,26108,26509
+2026-12-05 17:40:16,2073620,Arena Breakout: Infinite,changed,rank,77,75
+2026-12-05 17:40:16,2073620,Arena Breakout: Infinite,changed,players,26319,26462
+2026-12-05 17:40:16,2073620,Arena Breakout: Infinite,changed,peak_today,26319,26472
+2026-12-05 17:40:16,1364780,Street Fighter™ 6,changed,rank,74,76
+2026-12-05 17:40:16,1364780,Street Fighter™ 6,changed,players,28670,26285
+2026-12-05 17:40:16,1962700,Subnautica 2,changed,rank,76,77
+2026-12-05 17:40:16,1962700,Subnautica 2,changed,players,26340,26094
+2026-12-05 17:40:16,3321460,Crimson Desert Enhanced,changed,rank,75,78
+2026-12-05 17:40:16,3321460,Crimson Desert Enhanced,changed,players,26360,26077
+2026-12-05 17:40:16,3321460,Crimson Desert Enhanced,changed,peak_today,26374,26382
+2026-12-05 17:40:16,3218350,Melvor Idle 2: A RuneScape Adventure,changed,rank,80,79
+2026-12-05 17:40:16,3218350,Melvor Idle 2: A RuneScape Adventure,changed,players,25608,26048
+2026-12-05 17:40:16,1158310,Crusader Kings III,changed,rank,79,80
+2026-12-05 17:40:16,1158310,Crusader Kings III,changed,players,25613,25611
+2026-12-05 17:40:16,3405690,EA SPORTS FC™ 26,changed,rank,83,81
+2026-12-05 17:40:16,3405690,EA SPORTS FC™ 26,changed,players,25161,25218
+2026-12-05 17:40:16,3405690,EA SPORTS FC™ 26,changed,peak_today,25161,25218
+2026-12-05 17:40:16,1771300,Kingdom Come: Deliverance II,changed,players,25464,24633
+2026-12-05 17:40:16,2399830,ARK: Survival Ascended,changed,rank,86,83
+2026-12-05 17:40:16,2399830,ARK: Survival Ascended,changed,players,24140,23921
+2026-12-05 17:40:16,813780,Age of Empires II: Definitive Edition,changed,rank,87,84
+2026-12-05 17:40:16,813780,Age of Empires II: Definitive Edition,changed,players,23477,23542
+2026-12-05 17:40:16,813780,Age of Empires II: Definitive Edition,changed,peak_today,23477,23542
+2026-12-05 17:40:16,548430,Deep Rock Galactic,changed,rank,84,85
+2026-12-05 17:40:16,548430,Deep Rock Galactic,changed,players,24631,23494
+2026-12-05 17:40:16,594650,Hunt: Showdown 1896,changed,rank,81,86
+2026-12-05 17:40:16,594650,Hunt: Showdown 1896,changed,players,25470,23353
+2026-12-05 17:40:16,2622380,ELDEN RING NIGHTREIGN,changed,rank,85,87
+2026-12-05 17:40:16,2622380,ELDEN RING NIGHTREIGN,changed,players,24620,22087
+2026-12-05 17:40:16,1449850,Yu-Gi-Oh! Master Duel,changed,players,23067,21960
+2026-12-05 17:40:16,1449850,Yu-Gi-Oh! Master Duel,changed,peak_today,28307,26234
+2026-12-05 17:40:16,1665460,eFootball™,changed,rank,90,89
+2026-12-05 17:40:16,1665460,eFootball™,changed,players,21613,21838
+2026-12-05 17:40:16,4356430,NBA 2K27,changed,rank,89,90
+2026-12-05 17:40:16,4356430,NBA 2K27,changed,players,22380,21556
+2026-12-05 17:40:16,1030300,Hollow Knight: Silksong,changed,players,21583,21116
+2026-12-05 17:40:16,376210,The Isle,changed,rank,97,92
+2026-12-05 17:40:16,376210,The Isle,changed,players,20243,20489
+2026-12-05 17:40:16,376210,The Isle,changed,peak_today,20243,20489
+2026-12-05 17:40:16,526870,Satisfactory,changed,rank,100,93
+2026-12-05 17:40:16,526870,Satisfactory,changed,players,19991,20432
+2026-12-05 17:40:16,526870,Satisfactory,changed,peak_today,19991,20432
+2026-12-05 17:40:16,1818450,STALZONE,changed,rank,93,94
+2026-12-05 17:40:16,1818450,STALZONE,changed,players,20685,20203
+2026-12-05 17:40:16,2183900,"Warhammer 40,000: Space Marine 2",changed,rank,92,95
+2026-12-05 17:40:16,2183900,"Warhammer 40,000: Space Marine 2",changed,players,20744,20129
+2026-12-05 17:40:16,346110,ARK: Survival Evolved,changed,rank,94,96
+2026-12-05 17:40:16,346110,ARK: Survival Evolved,changed,players,20667,19787
+2026-12-05 17:40:16,2139460,Once Human,changed,rank,99,97
+2026-12-05 17:40:16,2139460,Once Human,changed,players,20175,19726
+2026-12-05 17:40:16,4126040,Aniimo,new,,,
+2026-12-05 17:40:16,2483190,Forza Horizon 6,changed,rank,96,99
+2026-12-05 17:40:16,2483190,Forza Horizon 6,changed,players,20443,19646
+2026-12-05 17:40:16,2483190,Forza Horizon 6,changed,peak_today,20914,20846
+2026-12-05 17:40:16,1144200,Ready or Not,changed,rank,95,100
+2026-12-05 17:40:16,1144200,Ready or Not,changed,players,20604,19451
+2026-12-05 17:40:16,582010,Monster Hunter: World,gone,,,
+2026-12-05 18:10:16,730,Counter-Strike 2,changed,players,1237560,1202444
+2026-12-05 18:10:16,570,Dota 2,changed,players,1096613,1088741
+2026-12-05 18:10:16,578080,PUBG: BATTLEGROUNDS,changed,players,687455,630486
+2026-12-05 18:10:16,4262460,ROB RUN,changed,players,361926,364061
+2026-12-05 18:10:16,3419430,Bongo Cat,changed,players,202192,201584
+2026-12-05 18:10:16,1172470,Apex Legends™,changed,players,194279,179030
+2026-12-05 18:10:16,1422450,Deadlock,changed,players,156676,156847
+2026-12-05 18:10:16,252490,Rust,changed,players,134822,135153
+2026-12-05 18:10:16,2868840,Slay the Spire 2,changed,players,122523,117151
+2026-12-05 18:10:16,440,Team Fortress 2,changed,rank,12,10
+2026-12-05 18:10:16,440,Team Fortress 2,changed,players,110967,114411
+2026-12-05 18:10:16,440,Team Fortress 2,changed,peak_today,113200,114411
+2026-12-05 18:10:16,3240220,Grand Theft Auto V Enhanced,changed,rank,10,11
+2026-12-05 18:10:16,3240220,Grand Theft Auto V Enhanced,changed,players,115056,110919
+2026-12-05 18:10:16,431960,Wallpaper Engine,changed,rank,11,12
+2026-12-05 18:10:16,431960,Wallpaper Engine,changed,players,113346,110004
+2026-12-05 18:10:16,3393110,AION 2,changed,players,104450,105188
+2026-12-05 18:10:16,1938090,Call of Duty®,changed,players,103196,101582
+2026-12-05 18:10:16,1174180,Red Dead Redemption 2,changed,players,95550,93993
+2026-12-05 18:10:16,1091500,Cyberpunk 2077,changed,players,94613,93481
+2026-12-05 18:10:16,271590,Grand Theft Auto V Legacy,changed,players,91620,90449
+2026-12-05 18:10:16,236390,War Thunder,changed,players,87552,85248
+2026-12-05 18:10:16,4115450,Phantom Blade Zero,changed,players,86327,80230
+2026-12-05 18:10:16,2507950,Delta Force,changed,players,82232,76195
+2026-12-05 18:10:16,413150,Stardew Valley,changed,players,71381,67787
+2026-12-05 18:10:16,359550,Tom Clancy's Rainbow Six Siege,changed,players,66455,65820
+2026-12-05 18:10:16,2272360,"Warhammer 40,000: Dawn of War IV",changed,rank,25,23
+2026-12-05 18:10:16,2272360,"Warhammer 40,000: Dawn of War IV",changed,players,64468,64615
+2026-12-05 18:10:16,438100,VRChat,changed,players,64814,64065
+2026-12-05 18:10:16,230410,Warframe,changed,rank,23,25
+2026-12-05 18:10:16,230410,Warframe,changed,players,65042,63723
+2026-12-05 18:10:16,4080220,EA SPORTS FC™ 27,changed,players,62701,61562
+2026-12-05 18:10:16,3678970,TBH: Task Bar Hero,changed,players,61073,60324
+2026-12-05 18:10:16,4530370,Football Manager 27,changed,rank,29,28
+2026-12-05 18:10:16,4530370,Football Manager 27,changed,players,60164,60201
+2026-12-05 18:10:16,381210,Dead by Daylight,changed,rank,28,29
+2026-12-05 18:10:16,381210,Dead by Daylight,changed,players,60838,59429
+2026-12-05 18:10:16,2357570,Overwatch®,changed,players,58617,57817
+2026-12-05 18:10:16,322170,Geometry Dash,changed,players,55891,56137
+2026-12-05 18:10:16,322170,Geometry Dash,changed,peak_today,55891,56137
+2026-12-05 18:10:16,5052450,Desktop Wallet Heroes,changed,players,53969,52641
+2026-12-05 18:10:16,5052450,Desktop Wallet Heroes,changed,peak_today,65962,64171
+2026-12-05 18:10:16,1366800,Crosshair X,changed,rank,40,33
+2026-12-05 18:10:16,1366800,Crosshair X,changed,players,46879,51560
+2026-12-05 18:10:16,1366800,Crosshair X,changed,peak_today,46879,51560
+2026-12-05 18:10:16,1973530,Limbus Company,changed,rank,33,34
+2026-12-05 18:10:16,1973530,Limbus Company,changed,players,53003,50237
+2026-12-05 18:10:16,394360,Hearts of Iron IV,changed,rank,34,35
+2026-12-05 18:10:16,394360,Hearts of Iron IV,changed,players,50705,49503
+2026-12-05 18:10:16,227300,Euro Truck Simulator 2,changed,players,49622,49244
+2026-12-05 18:10:16,4348910,Probably Stolen - Cyberpunk Shopkeeper Sim,changed,rank,35,37
+2026-12-05 18:10:16,4348910,Probably Stolen - Cyberpunk Shopkeeper Sim,changed,players,50348,48458
+2026-12-05 18:10:16,1086940,Baldur's Gate 3,changed,rank,39,38
+2026-12-05 18:10:16,1086940,Baldur's Gate 3,changed,players,46938,46860
+2026-12-05 18:10:16,1867240,WARDOGS,changed,rank,41,39
+2026-12-05 18:10:16,1867240,WARDOGS,changed,players,46075,46640
+2026-12-05 18:10:16,2767030,Marvel Rivals,changed,rank,42,40
+2026-12-05 18:10:16,2767030,Marvel Rivals,changed,players,44869,45236
+2026-12-05 18:10:16,322330,Don't Starve Together,changed,rank,37,41
+2026-12-05 18:10:16,322330,Don't Starve Together,changed,players,49003,45090
+2026-12-05 18:10:16,221100,DayZ,changed,rank,43,42
+2026-12-05 18:10:16,221100,DayZ,changed,players,43184,43840
+2026-12-05 18:10:16,221100,DayZ,changed,peak_today,43184,43840
+2026-12-05 18:10:16,1203220,NARAKA: BLADEPOINT,changed,rank,38,43
+2026-12-05 18:10:16,1203220,NARAKA: BLADEPOINT,changed,players,47461,42701
+2026-12-05 18:10:16,108600,Project Zomboid,changed,players,42417,42208
+2026-12-05 18:10:16,250900,The Binding of Isaac: Rebirth,changed,rank,46,45
+2026-12-05 18:10:16,250900,The Binding of Isaac: Rebirth,changed,players,42066,40820
+2026-12-05 18:10:16,289070,Sid Meier’s Civilization® VI,changed,rank,47,46
+2026-12-05 18:10:16,289070,Sid Meier’s Civilization® VI,changed,players,41141,39970
+2026-12-05 18:10:16,1623730,Palworld,changed,rank,48,47
+2026-12-05 18:10:16,1623730,Palworld,changed,players,39814,38591
+2026-12-05 18:10:16,892970,Valheim,changed,rank,50,48
+2026-12-05 18:10:16,892970,Valheim,changed,players,37401,38183
+2026-12-05 18:10:16,892970,Valheim,changed,peak_today,38181,38183
+2026-12-05 18:10:16,1808500,ARC Raiders,changed,rank,51,49
+2026-12-05 18:10:16,1808500,ARC Raiders,changed,players,37350,37953
+2026-12-05 18:10:16,105600,Terraria,changed,rank,49,50
+2026-12-05 18:10:16,105600,Terraria,changed,players,38931,37532
+2026-12-05 18:10:16,294100,RimWorld,changed,rank,52,51
+2026-12-05 18:10:16,294100,RimWorld,changed,players,36988,36588
+2026-12-05 18:10:16,1426210,It Takes Two,changed,rank,45,52
+2026-12-05 18:10:16,1426210,It Takes Two,changed,players,42280,36325
+2026-12-05 18:10:16,1905180,OBS Studio,changed,players,35826,35922
+2026-12-05 18:10:16,3241660,R.E.P.O.,changed,players,35304,34317
+2026-12-05 18:10:16,2300320,Farming Simulator 25,changed,rank,56,55
+2026-12-05 18:10:16,2300320,Farming Simulator 25,changed,players,33405,33935
+2026-12-05 18:10:16,2807960,Battlefield™ 6,changed,rank,55,56
+2026-12-05 18:10:16,2807960,Battlefield™ 6,changed,players,35074,33858
+2026-12-05 18:10:16,4000,Garry's Mod,changed,players,32827,32868
+2026-12-05 18:10:16,4000,Garry's Mod,changed,peak_today,32827,32931
+2026-12-05 18:10:16,1142710,Total War: WARHAMMER III,changed,rank,59,58
+2026-12-05 18:10:16,1142710,Total War: WARHAMMER III,changed,players,32054,31936
+2026-12-05 18:10:16,550,Left 4 Dead 2,changed,rank,58,59
+2026-12-05 18:10:16,550,Left 4 Dead 2,changed,players,32608,31546
+2026-12-05 18:10:16,1203620,Enshrouded,changed,rank,64,60
+2026-12-05 18:10:16,1203620,Enshrouded,changed,players,30955,31518
+2026-12-05 18:10:16,1203620,Enshrouded,changed,peak_today,30955,31518
+2026-12-05 18:10:16,489830,The Elder Scrolls V: Skyrim Special Edition,changed,rank,63,61
+2026-12-05 18:10:16,489830,The Elder Scrolls V: Skyrim Special Edition,changed,players,30972,31455
+2026-12-05 18:10:16,489830,The Elder Scrolls V: Skyrim Special Edition,changed,peak_today,30972,31455
+2026-12-05 18:10:16,292030,The Witcher 3: Wild Hunt — Remastered,changed,players,31533,31336
+2026-12-05 18:10:16,238960,Path of Exile,changed,rank,65,63
+2026-12-05 18:10:16,238960,Path of Exile,changed,players,30817,31133
+2026-12-05 18:10:16,238960,Path of Exile,changed,peak_today,30890,31133
+2026-12-05 18:10:16,1245620,ELDEN RING,changed,rank,61,64
+2026-12-05 18:10:16,1245620,ELDEN RING,changed,players,31742,30879
+2026-12-05 18:10:16,1222670,The Sims™ 4,changed,rank,67,65
+2026-12-05 18:10:16,1222670,The Sims™ 4,changed,players,30558,30872
+2026-12-05 18:10:16,1222670,The Sims™ 4,changed,peak_today,30558,30872
+2026-12-05 18:10:16,3932890,Escape from Tarkov,changed,rank,60,66
+2026-12-05 18:10:16,3932890,Escape from Tarkov,changed,players,31931,30648
+2026-12-05 18:10:16,261550,Mount & Blade II: Bannerlord,changed,rank,66,67
+2026-12-05 18:10:16,261550,Mount & Blade II: Bannerlord,changed,players,30767,29956
+2026-12-05 18:10:16,2344520,Diablo® IV,changed,rank,69,68
+2026-12-05 18:10:16,2344520,Diablo® IV,changed,players,29031,28531
+2026-12-05 18:10:16,3681610,DRAGON QUEST MONSTERS: The Withered World,changed,rank,70,69
+2026-12-05 18:10:16,3681610,DRAGON QUEST MONSTERS: The Withered World,changed,players,28877,27742
+2026-12-05 18:10:16,1281930,tModLoader,changed,rank,68,70
+2026-12-05 18:10:16,1281930,tModLoader,changed,players,29083,27664
+2026-12-05 18:10:16,251570,7 Days to Die,changed,rank,73,71
+2026-12-05 18:10:16,251570,7 Days to Die,changed,players,28175,27631
+2026-12-05 18:10:16,553850,HELLDIVERS™ 2,changed,rank,71,72
+2026-12-05 18:10:16,553850,HELLDIVERS™ 2,changed,players,28300,27040
+2026-12-05 18:10:16,2246340,Monster Hunter Wilds,changed,rank,72,73
+2026-12-05 18:10:16,2246340,Monster Hunter Wilds,changed,players,28208,26954
+2026-12-05 18:10:16,284160,BeamNG.drive,changed,players,26509,26709
+2026-12-05 18:10:16,284160,BeamNG.drive,changed,peak_today,26509,26709
+2026-12-05 18:10:16,3218350,Melvor Idle 2: A RuneScape Adventure,changed,rank,79,75
+2026-12-05 18:10:16,3218350,Melvor Idle 2: A RuneScape Adventure,changed,players,26048,26385
+2026-12-05 18:10:16,2073620,Arena Breakout: Infinite,changed,rank,75,76
+2026-12-05 18:10:16,2073620,Arena Breakout: Infinite,changed,players,26462,26337
+2026-12-05 18:10:16,3321460,Crimson Desert Enhanced,changed,rank,78,77
+2026-12-05 18:10:16,3321460,Crimson Desert Enhanced,changed,players,26077,25927
+2026-12-05 18:10:16,1962700,Subnautica 2,changed,rank,77,78
+2026-12-05 18:10:16,1962700,Subnautica 2,changed,players,26094,25679
+2026-12-05 18:10:16,1158310,Crusader Kings III,changed,rank,80,79
+2026-12-05 18:10:16,1158310,Crusader Kings III,changed,players,25611,25486
+2026-12-05 18:10:16,3405690,EA SPORTS FC™ 26,changed,rank,81,80
+2026-12-05 18:10:16,3405690,EA SPORTS FC™ 26,changed,players,25218,25049
+2026-12-05 18:10:16,1364780,Street Fighter™ 6,changed,rank,76,81
+2026-12-05 18:10:16,1364780,Street Fighter™ 6,changed,players,26285,24615
+2026-12-05 18:10:16,1771300,Kingdom Come: Deliverance II,changed,players,24633,23982
+2026-12-05 18:10:16,813780,Age of Empires II: Definitive Edition,changed,rank,84,83
+2026-12-05 18:10:16,813780,Age of Empires II: Definitive Edition,changed,players,23542,23764
+2026-12-05 18:10:16,813780,Age of Empires II: Definitive Edition,changed,peak_today,23542,23778
+2026-12-05 18:10:16,2399830,ARK: Survival Ascended,changed,rank,83,84
+2026-12-05 18:10:16,2399830,ARK: Survival Ascended,changed,players,23921,23733
+2026-12-05 18:10:16,548430,Deep Rock Galactic,changed,players,23494,22533
+2026-12-05 18:10:16,594650,Hunt: Showdown 1896,changed,players,23353,22090
+2026-12-05 18:10:16,1665460,eFootball™,changed,rank,89,87
+2026-12-05 18:10:16,1665460,eFootball™,changed,players,21838,21900
+2026-12-05 18:10:16,1665460,eFootball™,changed,peak_today,21943,21912
+2026-12-05 18:10:16,1449850,Yu-Gi-Oh! Master Duel,changed,players,21960,20946
+2026-12-05 18:10:16,1449850,Yu-Gi-Oh! Master Duel,changed,peak_today,26234,24259
+2026-12-05 18:10:16,526870,Satisfactory,changed,rank,93,89
+2026-12-05 18:10:16,526870,Satisfactory,changed,players,20432,20692
+2026-12-05 18:10:16,526870,Satisfactory,changed,peak_today,20432,20692
+2026-12-05 18:10:16,1030300,Hollow Knight: Silksong,changed,rank,91,90
+2026-12-05 18:10:16,1030300,Hollow Knight: Silksong,changed,players,21116,20549
+2026-12-05 18:10:16,4356430,NBA 2K27,changed,rank,90,91
+2026-12-05 18:10:16,4356430,NBA 2K27,changed,players,21556,20486
+2026-12-05 18:10:16,376210,The Isle,changed,players,20489,20480
+2026-12-05 18:10:16,376210,The Isle,changed,peak_today,20489,20508
+2026-12-05 18:10:16,1818450,STALZONE,changed,rank,94,93
+2026-12-05 18:10:16,1818450,STALZONE,changed,players,20203,20316
+2026-12-05 18:10:16,2622380,ELDEN RING NIGHTREIGN,changed,rank,87,94
+2026-12-05 18:10:16,2622380,ELDEN RING NIGHTREIGN,changed,players,22087,20303
+2026-12-05 18:10:16,4126040,Aniimo,changed,rank,98,95
+2026-12-05 18:10:16,4126040,Aniimo,changed,players,19715,19888
+2026-12-05 18:10:16,4126040,Aniimo,changed,peak_today,19715,19888
+2026-12-05 18:10:16,2183900,"Warhammer 40,000: Space Marine 2",changed,rank,95,96
+2026-12-05 18:10:16,2183900,"Warhammer 40,000: Space Marine 2",changed,players,20129,19633
+2026-12-05 18:10:16,2139460,Once Human,changed,players,19726,19475
+2026-12-05 18:10:16,427520,Factorio,new,,,
+2026-12-05 18:10:16,346110,ARK: Survival Evolved,changed,rank,96,99
+2026-12-05 18:10:16,346110,ARK: Survival Evolved,changed,players,19787,19286
+2026-12-05 18:10:16,2483190,Forza Horizon 6,changed,rank,99,100
+2026-12-05 18:10:16,2483190,Forza Horizon 6,changed,players,19646,19053
+2026-12-05 18:10:16,1144200,Ready or Not,gone,,,
